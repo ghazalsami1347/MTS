@@ -4,4 +4,4 @@
 :HL["/images/blue-systems-small.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"path","t":"oc","k":"ru/about","s":["about","contact","services"]},"h":131184,"c":"$Q2"}]]
-0:{"b":"NOT4F1j56N2mrYHCf2veJ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"v4KZtuajuJhPuI2uvOfGm","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

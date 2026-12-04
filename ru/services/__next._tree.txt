@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/3cbjlrmlvap13.css","style"]
+:HC["/",""]
+:HL["/brand/mytech-logo.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"path","t":"oc","k":"ru/services","s":["about","contact","services"]},"h":131184,"c":"$Q2"}]]
+0:{"b":"v4KZtuajuJhPuI2uvOfGm","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
